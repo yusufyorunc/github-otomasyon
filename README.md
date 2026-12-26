@@ -4,9 +4,9 @@ Bu repository her gün UTC 12:00'de otomatik olarak güncellenir.
 
 ## 📅 Son Güncelleme
 
-**Tarih:** `2026-12-25`  
-**Saat:** `18:12:58`  
-**Tam Zaman:** `2026-12-25 18:12:58 UTC`
+**Tarih:** `2026-12-26`  
+**Saat:** `17:13:47`  
+**Tam Zaman:** `2026-12-26 17:13:47 UTC`
 
 ---
 
@@ -30,11 +30,11 @@ Bu repository GitHub Actions kullanarak her gün belirlenen saatte:
 
 ### 📊 İstatistikler
 
-- **Unix Timestamp:** `1798222378`
+- **Unix Timestamp:** `1798305227`
 - **Workflow:** `.github/workflows/daily-update.yml`
 
 ---
 
 *Bu dosya otomatik olarak güncellenmiştir.*
 
-<!-- Last update: 2026-12-25 18:12:58 UTC -->
+<!-- Last update: 2026-12-26 17:13:47 UTC -->
